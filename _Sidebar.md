@@ -1,3 +1,0 @@
-## Side Bar
-
-Hah Hah
